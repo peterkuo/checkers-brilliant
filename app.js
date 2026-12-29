@@ -96,6 +96,7 @@
 
   // --- i18n ---
   let langPref = 'auto';
+  let entryLang = matchLanguage(new URLSearchParams(location.search).get('lang'));
   let currentLang = 'en';
 
   function resolveLang(pref) {
@@ -108,7 +109,7 @@
   }
 
   function applyTranslations() {
-    currentLang = resolveLang(langPref);
+    currentLang = resolveLang(entryLang || langPref);
     document.documentElement.lang = currentLang;
     document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
     document.title = t('appTitle');
@@ -165,7 +166,7 @@
       opt.textContent = pack.name;
       sel.appendChild(opt);
     }
-    sel.value = langPref;
+    sel.value = entryLang || langPref;
   }
 
   function populateLevelSelect() {
@@ -1942,6 +1943,7 @@
   // --- Wire Events ---
   function bindEvents() {
     $('language').addEventListener('change', e => {
+      entryLang = null;
       langPref = e.target.value;
       saveState();
       applyTranslations();
@@ -2550,8 +2552,6 @@
   // --- URL Params Initialization (?room=, ?fen=, ?pdn=, ?lang=) ---
   function handleInitialUrl() {
     const params = new URLSearchParams(location.search);
-    const langParam = params.get('lang');
-    if (langParam && Object.hasOwn(messages, langParam)) langPref = langParam;
 
     const room = params.get('room');
     if (room) {
