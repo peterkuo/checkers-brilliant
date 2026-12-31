@@ -247,7 +247,8 @@ const messages = {
     "sparringHintStage2": "!! Hint: Look closely at the piece on square {sq}.",
     "sparringHintStage3": "!! Answer: Try {pdn}!",
     "setupPresetPlaceholder": "— Curated !! Brilliant Shots —",
-    "studyJumpBrilliant": "!! Jump to brilliant"
+    "studyJumpBrilliant": "!! Jump to brilliant",
+    "feedback": "Report issue / suggestion / wish"
   },
   "zh-TW": {
     "name": "繁體中文",
@@ -495,7 +496,8 @@ const messages = {
     "sparringHintStage2": "!! 提示：留意 {sq} 格上的棋子動向。",
     "sparringHintStage3": "!! 解答：試試走 {pdn}！",
     "setupPresetPlaceholder": "— 精選 !! 棄子妙手起手 —",
-    "studyJumpBrilliant": "!! 跳到妙手"
+    "studyJumpBrilliant": "!! 跳到妙手",
+    "feedback": "回報問題／建議／敲碗"
   },
   "zh-CN": {
     "name": "简体中文",
@@ -743,7 +745,8 @@ const messages = {
     "sparringHintStage2": "!! 提示：留意 {sq} 格上的棋子动向。",
     "sparringHintStage3": "!! 解答：试试走 {pdn}！",
     "setupPresetPlaceholder": "— 精选 !! 弃子妙手起手 —",
-    "studyJumpBrilliant": "!! 跳到妙手"
+    "studyJumpBrilliant": "!! 跳到妙手",
+    "feedback": "反馈问题／建议／许愿"
   },
   "ja": {
     "name": "日本語",
@@ -991,7 +994,8 @@ const messages = {
     "sparringHintStage2": "!! ヒント：{sq} マスの駒に注目してください。",
     "sparringHintStage3": "!! 答え：{pdn} を試してみましょう！",
     "setupPresetPlaceholder": "— 厳選 !! 捨て駒ショット局面 —",
-    "studyJumpBrilliant": "!! 妙手へ移動"
+    "studyJumpBrilliant": "!! 妙手へ移動",
+    "feedback": "不具合報告・ご提案・リクエスト"
   },
   "ko": {
     "name": "한국어",
@@ -1239,7 +1243,8 @@ const messages = {
     "sparringHintStage2": "!! Hint: Look closely at the piece on square {sq}.",
     "sparringHintStage3": "!! Answer: Try {pdn}!",
     "setupPresetPlaceholder": "— Curated !! Brilliant Shots —",
-    "studyJumpBrilliant": "!! Jump to brilliant"
+    "studyJumpBrilliant": "!! Jump to brilliant",
+    "feedback": "문제 신고 / 제안 / 새 앱 요청"
   },
   "es": {
     "name": "Español",
@@ -1487,7 +1492,8 @@ const messages = {
     "sparringHintStage2": "!! Hint: Look closely at the piece on square {sq}.",
     "sparringHintStage3": "!! Answer: Try {pdn}!",
     "setupPresetPlaceholder": "— Curated !! Brilliant Shots —",
-    "studyJumpBrilliant": "!! Jump to brilliant"
+    "studyJumpBrilliant": "!! Jump to brilliant",
+    "feedback": "Reportar problema / sugerencia / idea"
   },
   "pt": {
     "name": "Português",
@@ -1735,7 +1741,8 @@ const messages = {
     "sparringHintStage2": "!! Hint: Look closely at the piece on square {sq}.",
     "sparringHintStage3": "!! Answer: Try {pdn}!",
     "setupPresetPlaceholder": "— Curated !! Brilliant Shots —",
-    "studyJumpBrilliant": "!! Jump to brilliant"
+    "studyJumpBrilliant": "!! Jump to brilliant",
+    "feedback": "Relatar problema / sugestão / ideia"
   },
   "fr": {
     "name": "Français",
@@ -1983,7 +1990,8 @@ const messages = {
     "sparringHintStage2": "!! Hint: Look closely at the piece on square {sq}.",
     "sparringHintStage3": "!! Answer: Try {pdn}!",
     "setupPresetPlaceholder": "— Curated !! Brilliant Shots —",
-    "studyJumpBrilliant": "!! Jump to brilliant"
+    "studyJumpBrilliant": "!! Jump to brilliant",
+    "feedback": "Signaler un bug / suggestion / idée"
   },
   "de": {
     "name": "Deutsch",
@@ -2231,7 +2239,8 @@ const messages = {
     "sparringHintStage2": "!! Hint: Look closely at the piece on square {sq}.",
     "sparringHintStage3": "!! Answer: Try {pdn}!",
     "setupPresetPlaceholder": "— Curated !! Brilliant Shots —",
-    "studyJumpBrilliant": "!! Jump to brilliant"
+    "studyJumpBrilliant": "!! Jump to brilliant",
+    "feedback": "Problem melden / Vorschlag / Wunsch"
   },
   "it": {
     "name": "Italiano",
@@ -2479,7 +2488,8 @@ const messages = {
     "sparringHintStage2": "!! Hint: Look closely at the piece on square {sq}.",
     "sparringHintStage3": "!! Answer: Try {pdn}!",
     "setupPresetPlaceholder": "— Curated !! Brilliant Shots —",
-    "studyJumpBrilliant": "!! Jump to brilliant"
+    "studyJumpBrilliant": "!! Jump to brilliant",
+    "feedback": "Segnala problema / suggerimento / idea"
   },
   "ru": {
     "name": "Русский",
@@ -2727,7 +2737,8 @@ const messages = {
     "sparringHintStage2": "!! Hint: Look closely at the piece on square {sq}.",
     "sparringHintStage3": "!! Answer: Try {pdn}!",
     "setupPresetPlaceholder": "— Curated !! Brilliant Shots —",
-    "studyJumpBrilliant": "!! Jump to brilliant"
+    "studyJumpBrilliant": "!! Jump to brilliant",
+    "feedback": "Сообщить о проблеме / идея / пожелание"
   },
   "tr": {
     "name": "Türkçe",
@@ -2975,7 +2986,8 @@ const messages = {
     "sparringHintStage2": "!! Hint: Look closely at the piece on square {sq}.",
     "sparringHintStage3": "!! Answer: Try {pdn}!",
     "setupPresetPlaceholder": "— Curated !! Brilliant Shots —",
-    "studyJumpBrilliant": "!! Jump to brilliant"
+    "studyJumpBrilliant": "!! Jump to brilliant",
+    "feedback": "Sorun bildir / öneri / yeni uygulama isteği"
   },
   "ar": {
     "name": "العربية",
@@ -3223,7 +3235,8 @@ const messages = {
     "sparringHintStage2": "!! Hint: Look closely at the piece on square {sq}.",
     "sparringHintStage3": "!! Answer: Try {pdn}!",
     "setupPresetPlaceholder": "— Curated !! Brilliant Shots —",
-    "studyJumpBrilliant": "!! Jump to brilliant"
+    "studyJumpBrilliant": "!! Jump to brilliant",
+    "feedback": "الإبلاغ عن مشكلة / اقتراح / أمنية"
   },
   "hi": {
     "name": "हिन्दी",
@@ -3471,7 +3484,8 @@ const messages = {
     "sparringHintStage2": "!! Hint: Look closely at the piece on square {sq}.",
     "sparringHintStage3": "!! Answer: Try {pdn}!",
     "setupPresetPlaceholder": "— Curated !! Brilliant Shots —",
-    "studyJumpBrilliant": "!! Jump to brilliant"
+    "studyJumpBrilliant": "!! Jump to brilliant",
+    "feedback": "समस्या रिपोर्ट / सुझाव / नए ऐप का अनुरोध"
   },
   "bn": {
     "name": "বাংলা",
@@ -3719,7 +3733,8 @@ const messages = {
     "sparringHintStage2": "!! Hint: Look closely at the piece on square {sq}.",
     "sparringHintStage3": "!! Answer: Try {pdn}!",
     "setupPresetPlaceholder": "— Curated !! Brilliant Shots —",
-    "studyJumpBrilliant": "!! Jump to brilliant"
+    "studyJumpBrilliant": "!! Jump to brilliant",
+    "feedback": "সমস্যা জানান / পরামর্শ / নতুন অ্যাপের অনুরোধ"
   },
   "id": {
     "name": "Bahasa Indonesia",
@@ -3967,7 +3982,8 @@ const messages = {
     "sparringHintStage2": "!! Hint: Look closely at the piece on square {sq}.",
     "sparringHintStage3": "!! Answer: Try {pdn}!",
     "setupPresetPlaceholder": "— Curated !! Brilliant Shots —",
-    "studyJumpBrilliant": "!! Jump to brilliant"
+    "studyJumpBrilliant": "!! Jump to brilliant",
+    "feedback": "Laporkan masalah / saran / ide aplikasi"
   },
   "vi": {
     "name": "Tiếng Việt",
@@ -4215,7 +4231,8 @@ const messages = {
     "sparringHintStage2": "!! Hint: Look closely at the piece on square {sq}.",
     "sparringHintStage3": "!! Answer: Try {pdn}!",
     "setupPresetPlaceholder": "— Curated !! Brilliant Shots —",
-    "studyJumpBrilliant": "!! Jump to brilliant"
+    "studyJumpBrilliant": "!! Jump to brilliant",
+    "feedback": "Báo lỗi / góp ý / đề xuất ứng dụng"
   },
   "th": {
     "name": "ไทย",
@@ -4463,7 +4480,8 @@ const messages = {
     "sparringHintStage2": "!! Hint: Look closely at the piece on square {sq}.",
     "sparringHintStage3": "!! Answer: Try {pdn}!",
     "setupPresetPlaceholder": "— Curated !! Brilliant Shots —",
-    "studyJumpBrilliant": "!! Jump to brilliant"
+    "studyJumpBrilliant": "!! Jump to brilliant",
+    "feedback": "แจ้งปัญหา / ข้อเสนอแนะ / ขอแอปใหม่"
   }
 };
 
